@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Contact — MediCare AI{% endblock %}
+{% block content %}
+<section class="section" style="padding-top:48px;">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Get in touch</span>
+      <h1>Questions, feedback, or a bug to report?</h1>
+      <p>This is a demo/educational project. Use the form below as a starting point — wire it up to your own email service or backend to make it functional.</p>
+    </div>
+
+    <div class="pad" style="max-width:640px;">
+      <div class="pad-header"><h3>Send a message</h3><span class="rx-mark">✎</span></div>
+      <div class="pad-body">
+        <form onsubmit="event.preventDefault(); this.querySelector('.hint').textContent='This form is a UI demo — connect it to your backend to send messages.';">
+          <div style="margin-bottom:14px;">
+            <label class="mono" style="font-size:.8rem; color:var(--ink-soft);">NAME</label>
+            <input required type="text" class="chat-input-demo" style="width:100%; padding:12px 14px; border-radius:8px; border:1px solid var(--line-strong); margin-top:6px;">
+          </div>
+          <div style="margin-bottom:14px;">
+            <label class="mono" style="font-size:.8rem; color:var(--ink-soft);">EMAIL</label>
+            <input required type="email" style="width:100%; padding:12px 14px; border-radius:8px; border:1px solid var(--line-strong); margin-top:6px;">
+          </div>
+          <div style="margin-bottom:18px;">
+            <label class="mono" style="font-size:.8rem; color:var(--ink-soft);">MESSAGE</label>
+            <textarea required rows="4" style="width:100%; padding:12px 14px; border-radius:8px; border:1px solid var(--line-strong); margin-top:6px; font-family:inherit;"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <p class="hint" style="margin-top:12px;"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

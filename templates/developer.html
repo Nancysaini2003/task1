@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Developer — MediCare AI{% endblock %}
+{% block content %}
+<section class="section" style="padding-top:48px;">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Under the hood</span>
+      <h1>Built with Flask, scikit-learn, and a rule-based + LLM-optional chatbot.</h1>
+    </div>
+    <div class="grid-3">
+      <div class="card"><span class="num">01</span><h4>Backend</h4><p>Python, Flask, pandas, numpy. Model artifact is a pickled scikit-learn SVC classifier.</p></div>
+      <div class="card"><span class="num">02</span><h4>Frontend</h4><p>Hand-written HTML/CSS/JS — no framework — using the Fraunces, IBM Plex Sans, and IBM Plex Mono type families.</p></div>
+      <div class="card"><span class="num">03</span><h4>Chatbot</h4><p>Local symptom/disease matching first; optional Anthropic API fallback if <code>ANTHROPIC_API_KEY</code> is set for open-ended questions.</p></div>
+    </div>
+    <div class="pad" style="margin-top:34px;">
+      <div class="pad-header"><h3>Project structure</h3><span class="rx-mark">{ }</span></div>
+      <div class="pad-body mono" style="font-size:.85rem; white-space:pre; overflow-x:auto;">app.py
+datasets/            (csv knowledge base + extra_diseases.json)
+models/svc.pkl        (trained classifier)
+templates/            (Jinja2 HTML)
+static/css/style.css
+static/js/main.js
+requirements.txt</div>
+    </div>
+  </div>
+</section>
+{% endblock %}

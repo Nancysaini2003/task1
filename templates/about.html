@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block title %}About — MediCare AI{% endblock %}
+{% block content %}
+<section class="section" style="padding-top:48px;">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">About the project</span>
+      <h1>Healthcare information, read like a chart.</h1>
+      <p>MediCare AI pairs a trained machine-learning classifier with a conversational assistant so people can quickly understand what their symptoms might point to — and what to do next.</p>
+    </div>
+
+    <div class="grid-3">
+      <div class="card">
+        <span class="num">01</span>
+        <h4>How prediction works</h4>
+        <p>A support-vector classifier was trained on a labeled dataset mapping 132 symptoms to 41 conditions. Selecting your symptoms builds a feature vector the model scores against those learned patterns.</p>
+      </div>
+      <div class="card">
+        <span class="num">02</span>
+        <h4>How the AI chat works</h4>
+        <p>The assistant first checks a local medical knowledge base covering 60+ conditions — including everything the ML model knows plus common conditions like COVID-19, anemia, and insomnia — before falling back to general guidance.</p>
+      </div>
+      <div class="card">
+        <span class="num">03</span>
+        <h4>Every report includes</h4>
+        <p>A plain-language description, precautions to take, common medication classes, recommended diet, and workout or self-care tips for the predicted condition.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="chart-rule"></div></div>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Coverage</span>
+      <h2>Conditions in the ML model</h2>
+      <p>These 41 conditions are the ones the symptom-checker model was directly trained to recognize from combinations of symptoms.</p>
+    </div>
+    <div class="disease-index">
+      {% for d in ["Fungal infection","Allergy","GERD","Chronic cholestasis","Drug Reaction","Peptic ulcer disease","AIDS","Diabetes","Gastroenteritis","Bronchial Asthma","Hypertension","Migraine","Cervical spondylosis","Paralysis (brain hemorrhage)","Jaundice","Malaria","Chicken pox","Dengue","Typhoid","Hepatitis A","Hepatitis B","Hepatitis C","Hepatitis D","Hepatitis E","Alcoholic hepatitis","Tuberculosis","Common Cold","Pneumonia","Hemorrhoids (piles)","Heart attack","Varicose veins","Hypothyroidism","Hyperthyroidism","Hypoglycemia","Osteoarthritis","Arthritis","Vertigo (positional)","Acne","Urinary tract infection","Psoriasis","Impetigo"] %}
+      <span>{{ d }}</span>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Coverage</span>
+      <h2>Extra conditions in the AI chat's knowledge base</h2>
+      <p>The chat assistant can also discuss these conditions directly by name, even though they're outside the ML model's trained symptom-prediction set.</p>
+    </div>
+    <div class="disease-index">
+      {% for d in ["COVID-19","Anemia","Asthma","Obesity","Depression","Anxiety Disorder","Sinusitis","Kidney Stones","Osteoporosis","Conjunctivitis","Gastritis","Food Poisoning","Chikungunya","Eczema","Tonsillitis","Insomnia","Anaphylaxis","Sciatica"] %}
+      <span>{{ d }}</span>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

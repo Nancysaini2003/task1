@@ -1,0 +1,162 @@
+{
+  "covid-19": {
+    "display": "COVID-19",
+    "description": "COVID-19 is a contagious respiratory illness caused by the SARS-CoV-2 virus. It spreads mainly through respiratory droplets and can range from mild cold-like symptoms to severe pneumonia.",
+    "precautions": ["isolate from others", "wear a mask indoors", "monitor oxygen levels", "seek medical help if breathless"],
+    "medications": ["Paracetamol (for fever)", "Antivirals (as prescribed)", "Cough syrup", "Vitamin C & D supplements"],
+    "diet": ["Warm fluids", "Vitamin C rich fruits", "Protein rich foods", "Ginger-honey tea"],
+    "workout": ["Rest well", "Light breathing exercises once recovering", "Avoid strenuous activity until cleared"]
+  },
+  "anemia": {
+    "display": "Anemia",
+    "description": "Anemia occurs when the body lacks enough healthy red blood cells or hemoglobin, leading to fatigue and weakness from reduced oxygen delivery to tissues.",
+    "precautions": ["get blood tests regularly", "avoid tea/coffee with meals", "treat underlying cause", "consult a doctor for iron studies"],
+    "medications": ["Iron supplements", "Folic acid", "Vitamin B12 injections", "Multivitamins"],
+    "diet": ["Iron-rich foods (spinach, red meat)", "Vitamin C to aid iron absorption", "Beetroot and pomegranate", "Leafy greens"],
+    "workout": ["Light walking", "Gentle stretching", "Avoid overexertion until levels improve"]
+  },
+  "asthma": {
+    "display": "Asthma",
+    "description": "Asthma is a chronic condition where the airways narrow and swell, producing extra mucus, which makes breathing difficult and can trigger coughing and wheezing.",
+    "precautions": ["avoid known triggers/allergens", "keep inhaler handy", "avoid smoke and dust", "get regular checkups"],
+    "medications": ["Bronchodilator inhalers", "Inhaled corticosteroids", "Leukotriene modifiers", "Antihistamines if allergy-linked"],
+    "diet": ["Anti-inflammatory foods", "Omega-3 rich fish", "Fresh fruits and vegetables", "Avoid known food triggers"],
+    "workout": ["Breathing exercises", "Swimming (in moderation)", "Avoid cold, dry-air workouts", "Warm up before exercise"]
+  },
+  "obesity": {
+    "display": "Obesity",
+    "description": "Obesity is a condition of excessive body fat accumulation that increases the risk of diabetes, heart disease, and other health problems.",
+    "precautions": ["monitor calorie intake", "increase physical activity", "get regular health screenings", "manage stress and sleep"],
+    "medications": ["Weight-management medication (as prescribed)", "Treatment for related conditions like diabetes/hypertension"],
+    "diet": ["Portion-controlled balanced diet", "High-fiber foods", "Reduce sugar and refined carbs", "Plenty of water"],
+    "workout": ["Brisk walking", "Strength training", "Cardio 30 mins/day", "Gradual increase in activity level"]
+  },
+  "depression": {
+    "display": "Depression",
+    "description": "Depression is a common mental health disorder marked by persistent sadness, loss of interest in activities, and a range of emotional and physical problems.",
+    "precautions": ["seek professional counselling", "maintain social connections", "keep a regular routine", "avoid alcohol and isolation"],
+    "medications": ["Antidepressants (as prescribed by a psychiatrist)", "Therapy/counselling is often combined with medication"],
+    "diet": ["Balanced nutritious meals", "Omega-3 rich foods", "Limit caffeine and alcohol", "Regular meal timings"],
+    "workout": ["Regular light exercise/walking", "Yoga and meditation", "Outdoor activity and sunlight exposure"]
+  },
+  "anxiety disorder": {
+    "display": "Anxiety Disorder",
+    "description": "Anxiety disorder involves excessive, persistent worry or fear that interferes with daily activities, often accompanied by physical symptoms like a racing heart.",
+    "precautions": ["practice relaxation techniques", "limit caffeine", "maintain a sleep schedule", "seek therapy if persistent"],
+    "medications": ["Anti-anxiety medication (as prescribed)", "SSRIs (as prescribed)", "Beta-blockers for physical symptoms"],
+    "diet": ["Magnesium-rich foods", "Herbal teas (chamomile)", "Limit sugar and caffeine", "Stay hydrated"],
+    "workout": ["Deep breathing exercises", "Yoga", "Regular aerobic exercise", "Meditation"]
+  },
+  "sinusitis": {
+    "display": "Sinusitis",
+    "description": "Sinusitis is inflammation of the sinus lining, often following a cold, causing facial pain, congestion, and thick nasal discharge.",
+    "precautions": ["use steam inhalation", "avoid allergens/irritants", "stay hydrated", "see a doctor if symptoms persist beyond 10 days"],
+    "medications": ["Decongestants", "Nasal saline spray", "Antibiotics (if bacterial, as prescribed)", "Pain relievers"],
+    "diet": ["Warm fluids and soups", "Spicy foods to clear congestion", "Vitamin C rich foods", "Avoid dairy if it worsens mucus"],
+    "workout": ["Light activity", "Steam inhalation sessions", "Avoid swimming during flare-ups"]
+  },
+  "kidney stones": {
+    "display": "Kidney Stones",
+    "description": "Kidney stones are hard mineral deposits that form in the kidneys and can cause severe pain as they pass through the urinary tract.",
+    "precautions": ["drink plenty of water", "reduce salt intake", "limit oxalate-rich foods", "get regular urine/blood tests"],
+    "medications": ["Pain relievers", "Alpha-blockers to help pass stones", "Medication based on stone type (as prescribed)"],
+    "diet": ["High fluid intake", "Reduce sodium", "Limit oxalate-rich foods (spinach, nuts)", "Adequate calcium from food"],
+    "workout": ["Regular walking to encourage stone passage", "Stay well hydrated during activity"]
+  },
+  "osteoporosis": {
+    "display": "Osteoporosis",
+    "description": "Osteoporosis is a condition where bones become weak and brittle due to loss of bone density, increasing fracture risk.",
+    "precautions": ["prevent falls at home", "get bone density scans", "avoid smoking and excess alcohol", "ensure adequate sunlight exposure"],
+    "medications": ["Calcium supplements", "Vitamin D supplements", "Bisphosphonates (as prescribed)"],
+    "diet": ["Calcium-rich foods (dairy, leafy greens)", "Vitamin D rich foods", "Protein for bone strength"],
+    "workout": ["Weight-bearing exercises", "Balance training to prevent falls", "Light resistance training"]
+  },
+  "conjunctivitis": {
+    "display": "Conjunctivitis (Pink Eye)",
+    "description": "Conjunctivitis is inflammation of the membrane covering the eye, often caused by infection or allergy, leading to redness, itching, and discharge.",
+    "precautions": ["avoid touching/rubbing eyes", "wash hands frequently", "don't share towels", "avoid contact lenses until healed"],
+    "medications": ["Antibiotic eye drops (if bacterial)", "Antihistamine eye drops (if allergic)", "Artificial tears"],
+    "diet": ["Vitamin A rich foods", "Stay hydrated", "General immune-supportive diet"],
+    "workout": ["No specific restriction, avoid swimming until healed"]
+  },
+  "gastritis": {
+    "display": "Gastritis",
+    "description": "Gastritis is inflammation of the stomach lining, causing pain, bloating, nausea, and indigestion, often from infection, NSAIDs, or excess alcohol.",
+    "precautions": ["avoid spicy/oily food", "avoid NSAIDs and alcohol", "eat smaller frequent meals", "manage stress"],
+    "medications": ["Antacids", "Proton pump inhibitors", "H2 blockers", "Antibiotics if H. pylori is the cause"],
+    "diet": ["Bland, low-fat foods", "Avoid spicy and acidic foods", "Small frequent meals", "Probiotic foods"],
+    "workout": ["Light walking after meals", "Avoid vigorous exercise right after eating"]
+  },
+  "food poisoning": {
+    "display": "Food Poisoning",
+    "description": "Food poisoning is an illness caused by consuming contaminated food, leading to nausea, vomiting, diarrhea, and stomach cramps.",
+    "precautions": ["stay hydrated with oral rehydration solution", "avoid solid food initially", "rest", "seek care if symptoms are severe or persistent"],
+    "medications": ["Oral rehydration salts", "Antiemetics (as prescribed)", "Antibiotics only if bacterial and prescribed"],
+    "diet": ["Clear fluids initially", "BRAT diet (banana, rice, applesauce, toast)", "Avoid dairy and fatty foods until recovered"],
+    "workout": ["Rest until symptoms subside", "Resume light activity gradually"]
+  },
+  "chikungunya": {
+    "display": "Chikungunya",
+    "description": "Chikungunya is a mosquito-borne viral infection causing sudden fever and severe joint pain, along with muscle pain, headache, and rash.",
+    "precautions": ["use mosquito repellents", "rest and stay hydrated", "avoid mosquito breeding spots", "monitor joint symptoms"],
+    "medications": ["Paracetamol for fever/pain", "Avoid NSAIDs/aspirin until dengue is ruled out"],
+    "diet": ["Fluids and fresh juices", "Protein-rich foods for recovery", "Anti-inflammatory foods"],
+    "workout": ["Rest during acute phase", "Gentle joint mobility exercises during recovery"]
+  },
+  "anorexia nervosa": {
+    "display": "Anorexia Nervosa",
+    "description": "Anorexia nervosa is a serious eating disorder characterized by an intense fear of gaining weight and severely restricted eating, requiring professional medical and psychological care.",
+    "precautions": ["seek specialized medical and psychiatric care immediately", "avoid isolating the individual", "involve family support"],
+    "medications": ["Treatment is managed by specialists; may include supervised nutritional therapy and psychiatric medication"],
+    "diet": ["Individualized nutrition plan under medical supervision only"],
+    "workout": ["Exercise plans only under professional medical guidance"]
+  },
+  "eczema": {
+    "display": "Eczema (Atopic Dermatitis)",
+    "description": "Eczema is a chronic skin condition causing dry, itchy, and inflamed skin patches, often linked to allergies or a sensitive immune system.",
+    "precautions": ["moisturize regularly", "avoid harsh soaps", "identify and avoid triggers", "avoid scratching affected areas"],
+    "medications": ["Topical corticosteroids", "Moisturizing emollients", "Antihistamines for itching"],
+    "diet": ["Anti-inflammatory foods", "Omega-3 rich foods", "Identify and avoid food triggers if any"],
+    "workout": ["Light activity", "Shower promptly after sweating to avoid irritation"]
+  },
+  "tonsillitis": {
+    "display": "Tonsillitis",
+    "description": "Tonsillitis is inflammation of the tonsils, usually due to viral or bacterial infection, causing sore throat, difficulty swallowing, and fever.",
+    "precautions": ["gargle with warm salt water", "rest the voice", "stay hydrated", "see a doctor if it's recurrent or severe"],
+    "medications": ["Pain relievers", "Antibiotics if bacterial (as prescribed)", "Throat lozenges"],
+    "diet": ["Warm soups and fluids", "Soft foods", "Avoid spicy/acidic foods", "Honey and warm water"],
+    "workout": ["Rest until fever subsides", "Resume normal activity gradually"]
+  },
+  "piles (external)": {
+    "display": "Hemorrhoids",
+    "description": "Hemorrhoids are swollen veins in the lower rectum and anus that can cause pain, itching, and bleeding, often from straining or prolonged sitting.",
+    "precautions": ["avoid straining during bowel movements", "avoid prolonged sitting", "keep the area clean", "use sitz baths"],
+    "medications": ["Topical hemorrhoid creams", "Stool softeners", "Pain relievers"],
+    "diet": ["High-fiber foods", "Plenty of water", "Avoid spicy foods", "Fruits and vegetables"],
+    "workout": ["Light walking", "Avoid heavy lifting", "Kegel exercises can help circulation"]
+  },
+  "insomnia": {
+    "display": "Insomnia",
+    "description": "Insomnia is a sleep disorder involving difficulty falling or staying asleep, leading to daytime fatigue and reduced quality of life.",
+    "precautions": ["maintain a consistent sleep schedule", "limit screen time before bed", "avoid caffeine late in the day", "create a restful environment"],
+    "medications": ["Sleep aids only as prescribed by a doctor", "Melatonin supplements (as advised)"],
+    "diet": ["Avoid heavy meals before bed", "Herbal teas like chamomile", "Limit caffeine and alcohol"],
+    "workout": ["Regular daytime exercise", "Relaxing evening stretches", "Avoid vigorous exercise close to bedtime"]
+  },
+  "anaphylaxis": {
+    "display": "Anaphylaxis",
+    "description": "Anaphylaxis is a severe, life-threatening allergic reaction that can cause airway swelling and a sudden drop in blood pressure, requiring emergency treatment.",
+    "precautions": ["call emergency services immediately", "use an epinephrine auto-injector if available", "keep the person lying down with legs raised", "avoid the triggering allergen going forward"],
+    "medications": ["Epinephrine injection (emergency)", "Antihistamines and steroids as follow-up care under medical supervision"],
+    "diet": ["Strict avoidance of the identified allergen"],
+    "workout": ["Not applicable during an acute reaction; discuss activity with an allergist afterward"]
+  },
+  "sciatica": {
+    "display": "Sciatica",
+    "description": "Sciatica refers to pain radiating along the sciatic nerve, from the lower back through the hips and down each leg, often caused by a herniated disc.",
+    "precautions": ["avoid prolonged sitting", "maintain good posture", "use proper lifting technique", "consult a doctor for persistent pain"],
+    "medications": ["Pain relievers", "Muscle relaxants", "Physical therapy as advised"],
+    "diet": ["Anti-inflammatory foods", "Adequate hydration", "Maintain healthy weight to reduce spinal load"],
+    "workout": ["Gentle stretching", "Physical therapy exercises", "Low-impact activities like walking or swimming"]
+  }
+}
